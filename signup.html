@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회원가입</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">회원가입</h1>
+
+      <form class="email-form" id="signupForm" novalidate>
+        <div class="input-group">
+          <label for="name">이름 <span class="required">*</span></label>
+          <input type="text" id="name" placeholder="홍길동" autocomplete="name" />
+          <span class="error-msg" id="nameError"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="email">이메일 <span class="required">*</span></label>
+          <input type="email" id="email" placeholder="example@email.com" autocomplete="email" />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="password">비밀번호 <span class="required">*</span></label>
+          <div class="password-wrapper">
+            <input type="password" id="password" placeholder="6자리 이상 입력" autocomplete="new-password" />
+            <button type="button" class="toggle-pw" id="togglePw" aria-label="비밀번호 표시">
+              <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+          <span class="error-msg" id="passwordError"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="passwordConfirm">비밀번호 확인 <span class="required">*</span></label>
+          <div class="password-wrapper">
+            <input type="password" id="passwordConfirm" placeholder="비밀번호 재입력" autocomplete="new-password" />
+            <button type="button" class="toggle-pw" id="togglePwConfirm" aria-label="비밀번호 확인 표시">
+              <svg id="eyeIconConfirm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+          <span class="error-msg" id="passwordConfirmError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-submit" id="submitBtn">가입하기</button>
+      </form>
+
+      <p class="switch-link">이미 계정이 있으신가요? <a href="index.html">로그인</a></p>
+    </div>
+  </div>
+
+  <script type="module" src="signup.js"></script>
+</body>
+</html>

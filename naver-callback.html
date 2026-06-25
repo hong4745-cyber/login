@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>네이버 로그인</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .callback-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 0;
+      text-align: center;
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 3px solid #e5e5e5;
+      border-top-color: #03C75A;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .callback-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .callback-icon.success { background: #f0fdf4; }
+    .callback-icon.error   { background: #fff5f5; }
+
+    .callback-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .callback-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+    }
+
+    .callback-desc {
+      font-size: 14px;
+      color: #888;
+      line-height: 1.5;
+    }
+
+    .callback-desc.error-text { color: #e53e3e; }
+
+    .btn-back {
+      background: #111;
+      color: #fff;
+      width: 100%;
+      margin-top: 8px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="callback-card" id="callbackCard">
+        <!-- 상태에 따라 JS가 렌더링 -->
+      </div>
+    </div>
+  </div>
+
+  <script src="naver-callback.js"></script>
+</body>
+</html>
